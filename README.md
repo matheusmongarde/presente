@@ -75,7 +75,7 @@ Clona, lê, cava. A resposta tá no repo. 🕵️
 
 **quem conseguir, me marca.** eu pago um café e aperto tua mão. ☕
 
-### — [@mongarde_](https://x.com/mongarde_)
+### — [@mongarde](https://x.com/mongarde)
 
 *boa sorte.* 🍀
 
